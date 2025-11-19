@@ -1,0 +1,10 @@
+C:\Users\dymno\Desktop\BPNN\BPNN\bin\Release\BPNN.exe.config
+C:\Users\dymno\Desktop\BPNN\BPNN\bin\Release\BPNN.exe
+C:\Users\dymno\Desktop\BPNN\BPNN\bin\Release\BPNN.pdb
+C:\Users\dymno\Desktop\BPNN\BPNN\obj\Release\BPNN.csproj.AssemblyReference.cache
+C:\Users\dymno\Desktop\BPNN\BPNN\obj\Release\BPNN.Form1.resources
+C:\Users\dymno\Desktop\BPNN\BPNN\obj\Release\BPNN.Properties.Resources.resources
+C:\Users\dymno\Desktop\BPNN\BPNN\obj\Release\BPNN.csproj.GenerateResource.cache
+C:\Users\dymno\Desktop\BPNN\BPNN\obj\Release\BPNN.csproj.CoreCompileInputs.cache
+C:\Users\dymno\Desktop\BPNN\BPNN\obj\Release\BPNN.exe
+C:\Users\dymno\Desktop\BPNN\BPNN\obj\Release\BPNN.pdb
